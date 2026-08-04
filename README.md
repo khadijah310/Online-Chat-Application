@@ -63,5 +63,3 @@ All connected clients will receive the broadcast.
 - Text-based user interface  
 - Clean and documented code
 
-## Screenshots
-(Add your screenshots here)
